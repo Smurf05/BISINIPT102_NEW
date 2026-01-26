@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IPT102BisinDomain\IPT102BisinDomain.csproj" />
+    <ProjectReference Include="..\IPT102BisinFramework\IPT102BisinFramework.csproj" />
+    <ProjectReference Include="..\IPT102BisinRepository\IPT102BisinRepository.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="apsetting.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

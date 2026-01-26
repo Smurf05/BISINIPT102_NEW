@@ -1,0 +1,10 @@
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\bin\Debug\IPT102BisinData.dacpac
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\bin\Debug\IPT102BisinData.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\bin\Debug\IPT102BisinData.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\IPT102BisinData.sqlproj.AssemblyReference.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\Model.xml
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\refactor.xml
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\postdeploy.sql
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\predeploy.sql
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\IPT102BisinData.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\IPT102BisinData.pdb

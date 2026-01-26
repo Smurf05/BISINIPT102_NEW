@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IPT102\\IPT102BisinSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\deleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\deleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\updateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\updateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\queries\\getresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\queries\\getresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\commands\\ideleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\commands\\ideleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\models\\residentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\models\\residentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\queries\\igetresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\queries\\igetresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\commands\\icreateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\commands\\icreateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\extensions\\residentextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\extensions\\residentextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResidentModel.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Models\\ResidentModel.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Models\\ResidentModel.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Models\\ResidentModel.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Models\\ResidentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:20:28.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGetResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:20:23.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICreateResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\ICreateResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Commands\\ICreateResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\ICreateResident.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Commands\\ICreateResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:19:55.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:15:43.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResidentExtension.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:15:33.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:15:19.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeleteResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\DeleteResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\DeleteResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\DeleteResident.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Commands\\DeleteResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:15:10.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\UpdateResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\UpdateResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\UpdateResident.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Commands\\UpdateResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:14:53.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDeleteResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\IDeleteResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Commands\\IDeleteResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\IDeleteResident.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Commands\\IDeleteResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:12:00.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetResident.cs",
+              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Queries\\GetResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Queries\\GetResident.cs",
+              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Queries\\GetResident.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Queries\\GetResident.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T06:56:53.041Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

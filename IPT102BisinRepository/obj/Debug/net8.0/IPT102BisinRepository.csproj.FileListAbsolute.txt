@@ -1,0 +1,16 @@
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\bin\Debug\net8.0\IPT102BisinRepository.deps.json
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\bin\Debug\net8.0\IPT102BisinRepository.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\bin\Debug\net8.0\IPT102BisinRepository.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\bin\Debug\net8.0\IPT102BisinDomain.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\bin\Debug\net8.0\IPT102BisinDomain.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.csproj.AssemblyReference.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.GeneratedMSBuildEditorConfig.editorconfig
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.AssemblyInfoInputs.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.AssemblyInfo.cs
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.csproj.CoreCompileInputs.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.sourcelink.json
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102Bi.91B39858.Up2Date
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\refint\IPT102BisinRepository.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\IPT102BisinRepository.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinRepository\obj\Debug\net8.0\ref\IPT102BisinRepository.dll

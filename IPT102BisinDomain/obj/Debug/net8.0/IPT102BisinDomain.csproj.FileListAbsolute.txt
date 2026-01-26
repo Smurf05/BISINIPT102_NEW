@@ -1,0 +1,12 @@
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\bin\Debug\net8.0\IPT102BisinDomain.deps.json
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\bin\Debug\net8.0\IPT102BisinDomain.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\bin\Debug\net8.0\IPT102BisinDomain.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.GeneratedMSBuildEditorConfig.editorconfig
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.AssemblyInfoInputs.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.AssemblyInfo.cs
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.csproj.CoreCompileInputs.cache
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.sourcelink.json
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\refint\IPT102BisinDomain.dll
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\IPT102BisinDomain.pdb
+D:\IPT102\IPT102BisinSolution\IPT102BisinDomain\obj\Debug\net8.0\ref\IPT102BisinDomain.dll
