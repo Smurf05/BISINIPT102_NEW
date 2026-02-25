@@ -1,45 +1,28 @@
-﻿using System;
-using IPT102BisinDomain.Models;
+﻿using IPT102BisInDomain.Models;
 
-namespace IPT102BisinFramework.Extensions
+namespace IPT102BisInFramework.Extensions
 {
-    public static class ResidentExtension
+    public static class StringExtension
     {
-        public static string ToFullName(this ResidentModel resident)
+        public static bool IsNullOrEmpty(this string value)
         {
-            if (resident is null) throw new ArgumentNullException(nameof(resident));
-
-            var middle = string.IsNullOrWhiteSpace(resident.MiddleName) ? string.Empty : $" {resident.MiddleName.Trim()}";
-            return $"{resident.FirstName.Trim()}{middle} {resident.LastName.Trim()}";
+            return string.IsNullOrEmpty(value);
         }
 
-        public static int GetAge(this ResidentModel resident, DateOnly? today = null)
+        public static string ToTitleCase(this string value)
         {
-            if (resident is null) throw new ArgumentNullException(nameof(resident));
+            if (string.IsNullOrEmpty(value))
+                return value;
 
-            var reference = today ?? DateOnly.FromDateTime(DateTime.UtcNow);
-            var age = reference.Year - resident.DateOfBirth.Year;
-
-            if (reference < new DateOnly(reference.Year, resident.DateOfBirth.Month, resident.DateOfBirth.Day))
+            var words = value.Split(' ');
+            for (int i = 0; i < words.Length; i++)
             {
-                age--;
+                if (words[i].Length > 0)
+                {
+                    words[i] = char.ToUpper(words[i][0]) + words[i].Substring(1).ToLower();
+                }
             }
-
-            return age;
-        }
-
-        public static DateTime ToSqlDateTime(this DateOnly date)
-        {
-            // SQL Server "date" maps to DateTime with time component ignored.
-            return date.ToDateTime(TimeOnly.MinValue);
-        }
-
-        public static string? NormalizeOrNull(this string? value)
-        {
-            if (value is null) return null;
-
-            var trimmed = value.Trim();
-            return trimmed.Length == 0 ? null : trimmed;
+            return string.Join(" ", words);
         }
     }
 }

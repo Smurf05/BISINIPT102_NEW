@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPT102BisinFramework", "IPT102BisinFramework\IPT102BisinFramework.csproj", "{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}"
 EndProject
@@ -12,10 +12,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPT102BisinRepository", "IPT102BisinRepository\IPT102BisinRepository.csproj", "{B8721BE8-6F63-4F17-91C8-4DF32FE44810}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPT102BisinWpfApp", "IPT102BisinWpfApp\IPT102BisinWpfApp.csproj", "{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPT102BisinBlazorApp1", "IPT102BisinBlazorApp1\IPT102BisinBlazorApp1.csproj", "{8B29D0B1-F089-46A6-AEBD-D8D39F608CB3}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPT102BisinMauiApp", "IPT102BisinMauiApp\IPT102BisinMauiApp.csproj", "{A774BD7E-DC91-45A1-B90A-F2E0FC5891F5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -45,14 +41,6 @@ Global
 		{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}.Debug|Any CPU.Build.0 = Release|Any CPU
 		{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8B29D0B1-F089-46A6-AEBD-D8D39F608CB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8B29D0B1-F089-46A6-AEBD-D8D39F608CB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8B29D0B1-F089-46A6-AEBD-D8D39F608CB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8B29D0B1-F089-46A6-AEBD-D8D39F608CB3}.Release|Any CPU.Build.0 = Release|Any CPU
-		{A774BD7E-DC91-45A1-B90A-F2E0FC5891F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{A774BD7E-DC91-45A1-B90A-F2E0FC5891F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{A774BD7E-DC91-45A1-B90A-F2E0FC5891F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{A774BD7E-DC91-45A1-B90A-F2E0FC5891F5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

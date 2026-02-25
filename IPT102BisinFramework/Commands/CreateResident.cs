@@ -1,63 +1,35 @@
-﻿using System;
-using System.Data;
-using System.Threading;
-using System.Threading.Tasks;
-using IPT102BisinDomain.Commands;
-using Microsoft.Data.SqlClient;
+﻿using System.Data;
+using Dapper;
+using IPT102BisInDomain.Commands;
+using IPT102BisInDomain.Models;
+using IPT102BisInRepository.Interfaces;
 
-namespace IPT102BisinFramework.Commands
+namespace IPT102BisInFramework.Commands
 {
-    internal class CreateResident : ICreateResident
+    public class CreateResident : ICreateResident
     {
-        private readonly string _connectionString;
+        private readonly IRepository _repository;
 
-        public CreateResident(string connectionString)
+        public CreateResident(IRepository repository)
         {
-            _connectionString = connectionString ?? throw new ArgumentNullException(nameof(connectionString));
+            _repository = repository;
         }
 
-        public async Task<int> CreateAsync(
-            string residentCode,
-            string firstName,
-            string lastName,
-            string? middleName,
-            string gender,
-            DateOnly dateOfBirth,
-            string civilStatus,
-            CancellationToken cancellationToken = default)
+        public async Task<int> CreateAsync(ResidentModel resident)
         {
-            using var connection = new SqlConnection(_connectionString);
-            await connection.OpenAsync(cancellationToken).ConfigureAwait(false);
+            var parameters = new DynamicParameters();
+            parameters.Add("@Code", resident.Code);
+            parameters.Add("@FirstName", resident.FirstName);
+            parameters.Add("@LastName", resident.LastName);
+            parameters.Add("@MiddleName", resident.MiddleName);
+            parameters.Add("@Gender", resident.Gender);
+            parameters.Add("@DateOfBirth", resident.DateOfBirth, DbType.Date);
+            parameters.Add("@CivilStatus", resident.CivilStatus);
+            parameters.Add("@NewRid", dbType: DbType.Int32, direction: ParameterDirection.Output);
 
-            using var command = new SqlCommand("CreateResident", connection)
-            {
-                CommandType = CommandType.StoredProcedure
-            };
+            await _repository.ExecuteAsync("CreateResident", parameters);
 
-            command.Parameters.Add(new SqlParameter("@ResidentCode", SqlDbType.NVarChar, 50) { Value = residentCode });
-            command.Parameters.Add(new SqlParameter("@FirstName", SqlDbType.NVarChar, 100) { Value = firstName });
-            command.Parameters.Add(new SqlParameter("@LastName", SqlDbType.NVarChar, 100) { Value = lastName });
-            command.Parameters.Add(new SqlParameter("@MiddleName", SqlDbType.NVarChar, 100) { Value = (object?)middleName ?? DBNull.Value });
-            command.Parameters.Add(new SqlParameter("@Gender", SqlDbType.NVarChar, 20) { Value = gender });
-            command.Parameters.Add(new SqlParameter("@DateOfBirth", SqlDbType.Date) { Value = dateOfBirth.ToDateTime(TimeOnly.MinValue) });
-            command.Parameters.Add(new SqlParameter("@CivilStatus", SqlDbType.NVarChar, 50) { Value = civilStatus });
-
-            var idParam = new SqlParameter("@NewResidentId", SqlDbType.Int) { Direction = ParameterDirection.Output };
-            command.Parameters.Add(idParam);
-
-            await command.ExecuteNonQueryAsync(cancellationToken).ConfigureAwait(false);
-
-            if (idParam.Value is int newId && newId > 0)
-            {
-                return newId;
-            }
-
-            command.Parameters.Remove(idParam);
-            command.CommandType = CommandType.StoredProcedure;
-            command.CommandText = "CreateResident";
-            var scalarResult = await command.ExecuteScalarAsync(cancellationToken).ConfigureAwait(false);
-
-            return scalarResult is int id ? id : Convert.ToInt32(scalarResult);
+            return parameters.Get<int>("@NewRid");
         }
     }
 }

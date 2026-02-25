@@ -1,8 +1,7 @@
-using System;
 using System.Data;
 using Dapper;
 
-namespace IPT102BisinRepository.TypeHandlers
+namespace IPT102BisInRepository.TypeHandlers
 {
     public class DateOnlyTypeHandler : SqlMapper.TypeHandler<DateOnly>
     {

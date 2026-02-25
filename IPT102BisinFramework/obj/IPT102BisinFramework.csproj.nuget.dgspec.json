@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\IPT102BisinFramework.csproj": {}
+    "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\IPT102BisinFramework.csproj": {}
   },
   "projects": {
-    "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
+    "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
         "projectName": "IPT102BisinDomain",
-        "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -66,18 +66,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\IPT102BisinFramework.csproj": {
+    "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\IPT102BisinFramework.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\IPT102BisinFramework.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\IPT102BisinFramework.csproj",
         "projectName": "IPT102BisinFramework",
-        "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\IPT102BisinFramework.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\IPT102BisinFramework.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -99,11 +99,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
-                "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj"
+              "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
+                "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj"
               },
-              "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\IPT102BisinRepository.csproj": {
-                "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\IPT102BisinRepository.csproj"
+              "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\IPT102BisinRepository.csproj": {
+                "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\IPT102BisinRepository.csproj"
               }
             }
           }
@@ -124,9 +124,9 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
-            "Microsoft.Data.SqlClient": {
+            "Dapper": {
               "target": "Package",
-              "version": "[6.1.4, )"
+              "version": "[2.1.66, )"
             }
           },
           "imports": [
@@ -145,18 +145,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\IPT102BisinRepository.csproj": {
+    "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\IPT102BisinRepository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\IPT102BisinRepository.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\IPT102BisinRepository.csproj",
         "projectName": "IPT102BisinRepository",
-        "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\IPT102BisinRepository.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\IPT102BisinRepository.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinRepository\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinRepository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -178,8 +178,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
-                "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj"
+              "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj": {
+                "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj"
               }
             }
           }
@@ -207,10 +207,6 @@
             "Microsoft.Data.SqlClient": {
               "target": "Package",
               "version": "[6.1.4, )"
-            },
-            "Microsoft.Extensions.Configuration": {
-              "target": "Package",
-              "version": "[10.0.2, )"
             }
           },
           "imports": [
@@ -229,7 +225,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

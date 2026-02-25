@@ -1,13 +1,12 @@
 ﻿using System.Threading;
 using System.Threading.Tasks;
 
-namespace IPT102BisinRepository.Interfaces
+namespace IPT102BisInRepository.Interfaces
 {
-    public interface IRepository<T>
+    public interface IRepository
     {
-        Task<T?> GetByIdAsync(int id, CancellationToken cancellationToken = default);
-        Task<int> CreateAsync(T entity, CancellationToken cancellationToken = default);
-        Task<bool> UpdateAsync(T entity, CancellationToken cancellationToken = default);
-        Task<bool> DeleteAsync(int id, CancellationToken cancellationToken = default);
+        Task<IEnumerable<T>> GetAllAsync<T>(string storedProcedure, object parameters = null);
+        Task<T> GetByIdAsync<T>(string storedProcedure, object parameters);
+        Task<int> ExecuteAsync(string storedProcedure, object parameters);
     }
 }

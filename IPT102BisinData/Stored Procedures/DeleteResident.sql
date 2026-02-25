@@ -1,9 +1,8 @@
 ﻿CREATE PROCEDURE [dbo].[DeleteResident]
-    @ResidentId INT
+   @Rid INT
 AS
 BEGIN
     SET NOCOUNT ON;
-
-    DELETE FROM [dbo].[Resident]
-    WHERE ResidentId = @ResidentId;
+    
+    DELETE FROM Resident WHERE Rid = @Rid
 END

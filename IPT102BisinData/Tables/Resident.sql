@@ -1,11 +1,11 @@
 ﻿CREATE TABLE [dbo].[Resident]
 (
-	 ResidentId INT IDENTITY(1,1) PRIMARY KEY,
-    ResidentCode NVARCHAR(20) UNIQUE,
-    FirstName NVARCHAR(50),
-    LastName NVARCHAR(50),
-    MiddleName NVARCHAR(50),
-    Gender NVARCHAR(10),
-    DateOfBirth DATE,
-    CivilStatus NVARCHAR(20),
+	[Rid] INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
+    Code NVARCHAR(50) NOT NULL UNIQUE,
+    FirstName NVARCHAR(100) NOT NULL,
+    LastName NVARCHAR(100) NOT NULL,
+    MiddleName NVARCHAR(100) NULL,
+    Gender NVARCHAR(10) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    CivilStatus NVARCHAR(20) NOT NULL
 )

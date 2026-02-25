@@ -1,35 +1,20 @@
-﻿using System;
-using System.Data;
-using System.Threading;
-using System.Threading.Tasks;
-using IPT102BisinDomain.Commands;
-using Microsoft.Data.SqlClient;
+﻿using IPT102BisInDomain.Commands;
+using IPT102BisInRepository.Interfaces;
 
-namespace IPT102BisinFramework.Commands
+namespace IPT102BisInFramework.Commands
 {
-    internal class DeleteResident : IDeleteResident
+    public class DeleteResident : IDeleteResident
     {
-        private readonly string _connectionString;
+        private readonly IRepository _repository;
 
-        public DeleteResident(string connectionString)
+        public DeleteResident(IRepository repository)
         {
-            _connectionString = connectionString ?? throw new ArgumentNullException(nameof(connectionString));
+            _repository = repository;
         }
 
-        public async Task<bool> DeleteAsync(int residentId, CancellationToken cancellationToken = default)
+        public async Task DeleteAsync(int id)
         {
-            using var connection = new SqlConnection(_connectionString);
-            await connection.OpenAsync(cancellationToken).ConfigureAwait(false);
-
-            using var command = new SqlCommand("DeleteResident", connection)
-            {
-                CommandType = CommandType.StoredProcedure
-            };
-
-            command.Parameters.Add(new SqlParameter("@ResidentId", SqlDbType.Int) { Value = residentId });
-
-            var rowsAffected = await command.ExecuteNonQueryAsync(cancellationToken).ConfigureAwait(false);
-            return rowsAffected > 0;
+            await _repository.ExecuteAsync("DeleteResident", new { Rid = id });
         }
     }
 }

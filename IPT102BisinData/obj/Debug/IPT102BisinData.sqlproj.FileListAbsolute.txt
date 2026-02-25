@@ -8,3 +8,15 @@ D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\postdeploy.sql
 D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\predeploy.sql
 D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\IPT102BisinData.dll
 D:\IPT102\IPT102BisinSolution\IPT102BisinData\obj\Debug\IPT102BisinData.pdb
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.dacpac
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.dll
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.pdb
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.sqlproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.dll
+C:\Users\LENOVO\Desktop\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.pdb
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.dacpac
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.dll
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\bin\Debug\IPT102BisinData.pdb
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.sqlproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.dll
+C:\Users\LENOVO\Desktop\BisinIPT102new\BisinIPT102\IPT102BisinData\obj\Debug\IPT102BisinData.pdb

@@ -1,46 +1,64 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\IPT102\\IPT102BisinSolution\\",
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\deleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\deleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\landingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\landingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\commands\\updateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\updateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\queries\\getresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\queries\\getresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\commands\\ideleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\commands\\ideleteresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\models\\residentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\models\\residentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\queries\\igetresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisindomain\\queries\\igetresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\queries\\igetresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisindomain\\commands\\icreateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\commands\\icreateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\extensions\\residentextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\landingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\landingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinframework\\extensions\\residentextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\extensions\\residentextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|d:\\ipt102\\ipt102bisinsolution\\ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\extensions\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisindomain\\commands\\iupdateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D8F4EB-29F8-416F-8F60-6EF375EB93AC}|IPT102BisinDomain\\IPT102BisinDomain.csproj|solutionrelative:ipt102bisindomain\\commands\\iupdateresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0EB621D-D404-4B53-8A38-935132491802}|IPT102BisinData\\IPT102BisinData.sqlproj|C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinData\\Stored Procedures\\GetResident.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0EB621D-D404-4B53-8A38-935132491802}|IPT102BisinData\\IPT102BisinData.sqlproj|solutionrelative:IPT102BisinData\\Stored Procedures\\GetResident.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinwpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C7D2BDD-48F5-44D3-B158-710023FDF6C7}|IPT102BisinWpfApp\\IPT102BisinWpfApp.csproj|solutionrelative:ipt102bisinwpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Resident.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Residents.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|c:\\users\\lenovo\\desktop\\bisinipt102new\\bisinipt102\\ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7532FF3B-72E8-46B6-8775-5E15CFDB8A11}|IPT102BisinFramework\\IPT102BisinFramework.csproj|solutionrelative:ipt102bisinframework\\commands\\createresident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,136 +68,183 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ResidentModel.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Models\\ResidentModel.cs",
-              "RelativeDocumentMoniker": "IPT102BisinDomain\\Models\\ResidentModel.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Models\\ResidentModel.cs",
-              "RelativeToolTip": "IPT102BisinDomain\\Models\\ResidentModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\App.xaml",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\App.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\App.xaml",
+              "RelativeToolTip": "IPT102BisinWpfApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T10:49:42.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LandingPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\LandingPage.xaml.cs",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\LandingPage.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\LandingPage.xaml.cs",
+              "RelativeToolTip": "IPT102BisinWpfApp\\LandingPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:20:28.885Z",
+              "WhenOpened": "2026-02-25T10:49:24.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LandingPage.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\LandingPage.xaml",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\LandingPage.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\LandingPage.xaml",
+              "RelativeToolTip": "IPT102BisinWpfApp\\LandingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T10:48:38.15Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "IGetResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Queries\\IGetResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinDomain\\Queries\\IGetResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Queries\\IGetResident.cs",
-              "RelativeToolTip": "IPT102BisinDomain\\Queries\\IGetResident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:20:23.64Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ICreateResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\ICreateResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinDomain\\Commands\\ICreateResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\ICreateResident.cs",
-              "RelativeToolTip": "IPT102BisinDomain\\Commands\\ICreateResident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:19:55.348Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "StringExtension.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
-              "RelativeDocumentMoniker": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
-              "RelativeToolTip": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:15:43.693Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\appsettings.json",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\appsettings.json",
+              "RelativeToolTip": "IPT102BisinWpfApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T07:47:35.143Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "ResidentExtension.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
               "RelativeDocumentMoniker": "IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
               "RelativeToolTip": "IPT102BisinFramework\\Extensions\\ResidentExtension.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:15:33.225Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T04:38:21.702Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CreateResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\CreateResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\CreateResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\CreateResident.cs",
-              "RelativeToolTip": "IPT102BisinFramework\\Commands\\CreateResident.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Extensions\\StringExtension.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:15:19.936Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T04:36:10.743Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DeleteResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\DeleteResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\DeleteResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\DeleteResident.cs",
-              "RelativeToolTip": "IPT102BisinFramework\\Commands\\DeleteResident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "IUpdateResident.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\Commands\\IUpdateResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Commands\\IUpdateResident.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\Commands\\IUpdateResident.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Commands\\IUpdateResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:15:10.894Z",
+              "WhenOpened": "2026-02-25T04:31:25.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\App.xaml.cs",
+              "RelativeToolTip": "IPT102BisinWpfApp\\App.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T03:31:53.854Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "UpdateResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\UpdateResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\UpdateResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Commands\\UpdateResident.cs",
-              "RelativeToolTip": "IPT102BisinFramework\\Commands\\UpdateResident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Title": "IGetResident.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "RelativeToolTip": "IPT102BisinDomain\\Queries\\IGetResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:14:53.505Z",
+              "WhenOpened": "2026-02-25T03:31:34.978Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IDeleteResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\IDeleteResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinDomain\\Commands\\IDeleteResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\Commands\\IDeleteResident.cs",
-              "RelativeToolTip": "IPT102BisinDomain\\Commands\\IDeleteResident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T00:12:00.602Z",
+              "DocumentIndex": 10,
+              "Title": "GetResident.sql",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinData\\Stored Procedures\\GetResident.sql",
+              "RelativeDocumentMoniker": "IPT102BisinData\\Stored Procedures\\GetResident.sql",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinData\\Stored Procedures\\GetResident.sql\r\n(localdb)\\ProjectModels.IPT102BisinData_1\r\n(SMURFIIES\\LENOVO)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-25T03:30:46.798Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GetResident.cs",
-              "DocumentMoniker": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Queries\\GetResident.cs",
-              "RelativeDocumentMoniker": "IPT102BisinFramework\\Queries\\GetResident.cs",
-              "ToolTip": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinFramework\\Queries\\GetResident.cs",
-              "RelativeToolTip": "IPT102BisinFramework\\Queries\\GetResident.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAIAwwAsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "dbo.Resident.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Resident.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Resident.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-25T02:26:02.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dbo.Residents.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Residents.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Residents/True/SqlTable/dbo.Residents.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-25T02:25:48.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateResident.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "RelativeDocumentMoniker": "IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "RelativeToolTip": "IPT102BisinFramework\\Commands\\CreateResident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-22T06:56:53.041Z",
+              "WhenOpened": "2026-02-25T02:24:42.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "IPT102BisinWpfApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T02:17:36.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "IPT102BisinWpfApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinWpfApp\\MainWindow.xaml",
+              "RelativeToolTip": "IPT102BisinWpfApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T02:17:22.012Z",
               "EditorCaption": ""
             }
           ]

@@ -1,29 +1,18 @@
 ﻿CREATE PROCEDURE [dbo].[CreateResident]
-    @ResidentCode NVARCHAR(20),
-    @FirstName    NVARCHAR(50),
-    @LastName     NVARCHAR(50),
-    @MiddleName   NVARCHAR(50),
-    @Gender       NVARCHAR(10),
-    @DateOfBirth  DATE,
-    @CivilStatus  NVARCHAR(20)
+    @Code NVARCHAR(50),
+    @FirstName NVARCHAR(100),
+    @LastName NVARCHAR(100),
+    @MiddleName NVARCHAR(100) = NULL,
+    @Gender NVARCHAR(10),
+    @DateOfBirth DATE,
+    @CivilStatus NVARCHAR(20),
+    @NewRid INT OUTPUT
 AS
 BEGIN
     SET NOCOUNT ON;
-
-    INSERT INTO [dbo].[Resident]
-        (ResidentCode, FirstName, LastName, MiddleName, Gender, DateOfBirth, CivilStatus)
-    VALUES
-        (@ResidentCode, @FirstName, @LastName, @MiddleName, @Gender, @DateOfBirth, @CivilStatus);
-
-    SELECT 
-        ResidentId,
-        ResidentCode,
-        FirstName,
-        LastName,
-        MiddleName,
-        Gender,
-        DateOfBirth,
-        CivilStatus
-    FROM [dbo].[Resident]
-    WHERE ResidentId = SCOPE_IDENTITY();
+    
+    INSERT INTO Resident (Code, FirstName, LastName, MiddleName, Gender, DateOfBirth, CivilStatus)
+    VALUES (@Code, @FirstName, @LastName, @MiddleName, @Gender, @DateOfBirth, @CivilStatus)
+    
+    SET @NewRid = SCOPE_IDENTITY()
 END

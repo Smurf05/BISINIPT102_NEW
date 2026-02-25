@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
+      "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
       "projectName": "IPT102BisinDomain",
-      "projectPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
+      "projectPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\IPT102BisinDomain.csproj",
       "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "D:\\IPT102\\IPT102BisinSolution\\IPT102BisinDomain\\obj\\",
+      "outputPath": "C:\\Users\\LENOVO\\Desktop\\BisinIPT102new\\BisinIPT102\\IPT102BisinDomain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -73,7 +73,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
